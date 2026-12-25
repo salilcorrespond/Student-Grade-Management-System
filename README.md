@@ -60,3 +60,11 @@ Salil Chowdhury
 ---
 
 If you find this project useful, feel free to explore the source code!
+
+
+## Program Output
+
+Here is a sample output of the Student Grade Management System:
+
+![Student Grade Management System Output](output.png)
+
